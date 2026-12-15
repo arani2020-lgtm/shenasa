@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_radar" android:title="@string/tab_radar" android:showAsAction="always" />
+    <item android:id="@+id/nav_map" android:title="@string/tab_map" android:showAsAction="always" />
+    <item android:id="@+id/nav_wifi" android:title="@string/tab_wifi" android:showAsAction="always" />
+</menu>

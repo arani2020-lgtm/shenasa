@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "ir.shenasa.track.app-release-32:/layout_tab_wifi.xml.flat",
+        "source": "ir.shenasa.track.app-main-33:/layout/tab_wifi.xml"
+    },
+    {
+        "merged": "ir.shenasa.track.app-release-32:/layout_tab_radar.xml.flat",
+        "source": "ir.shenasa.track.app-main-33:/layout/tab_radar.xml"
+    },
+    {
+        "merged": "ir.shenasa.track.app-release-32:/layout_activity_main.xml.flat",
+        "source": "ir.shenasa.track.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "ir.shenasa.track.app-release-32:/menu_nav.xml.flat",
+        "source": "ir.shenasa.track.app-main-33:/menu/nav.xml"
+    },
+    {
+        "merged": "ir.shenasa.track.app-release-32:/xml_file_paths.xml.flat",
+        "source": "ir.shenasa.track.app-main-33:/xml/file_paths.xml"
+    },
+    {
+        "merged": "ir.shenasa.track.app-release-32:/layout_tab_map.xml.flat",
+        "source": "ir.shenasa.track.app-main-33:/layout/tab_map.xml"
+    },
+    {
+        "merged": "ir.shenasa.track.app-release-32:/drawable_sat_dot.xml.flat",
+        "source": "ir.shenasa.track.app-main-33:/drawable/sat_dot.xml"
+    },
+    {
+        "merged": "ir.shenasa.track.app-release-32:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "ir.shenasa.track.app-main-33:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "ir.shenasa.track.app-release-32:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "ir.shenasa.track.app-main-33:/drawable/ic_launcher_foreground.xml"
+    }
+]

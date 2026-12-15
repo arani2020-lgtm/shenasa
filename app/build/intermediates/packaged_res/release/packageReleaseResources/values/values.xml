@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#7C9CFF</color>
+    <color name="accent2">#41D9A8</color>
+    <color name="bg">#0B0D10</color>
+    <color name="dim">#8B93A3</color>
+    <color name="line">#232833</color>
+    <color name="surface">#12151B</color>
+    <color name="text">#E7EAF0</color>
+    <color name="warn">#FFB454</color>
+    <string name="app_name">شناسایی</string>
+    <string name="check_update">بررسی بروزرسانی</string>
+    <string name="gps_wait">در انتظار موقعیت GPS…</string>
+    <string name="installing">دانلود بروزرسانی…</string>
+    <string name="loading_tle">دریافت مدار ماهواره‌ها…</string>
+    <string name="no_location">موقعیت GPS لازم است — لطفاً مجوز موقعیت را بدهید و GPS را روشن کنید.</string>
+    <string name="refresh_tle">به‌روزرسانی مدارها</string>
+    <string name="scan_wifi">اسکن وای‌فای</string>
+    <string name="starlink_freq">استارلینک — باند Ku: دانلینک ۱۰٫۷ تا ۱۲٫۷ گیگاهرتز، آپلینک حدود ۱۴ گیگاهرتز. ترمینال کاربر با شیلدهای فازشده (Phased Array) با ماهواره‌های در دید ارتباط برقرار می‌کند.</string>
+    <string name="tab_map">نقشه ماهواره‌ای</string>
+    <string name="tab_radar">رادار آسمان</string>
+    <string name="tab_wifi">وای‌فای و فرکانس</string>
+    <string name="tle_error">دریافت مدارها ناموفق بود — دوباره تلاش کنید</string>
+    <string name="update_available">بروزرسانی جدید موجود است</string>
+    <string name="update_fail">بررسی بروزرسانی ناموفق</string>
+    <string name="update_none">برنامه به‌روز است</string>
+    <string name="version">نسخه</string>
+    <string name="wifi_note">فاصله تخمینی از قدرت سیگنال (RSSI) با مدل افت فضای آزاد محاسبه می‌شود؛ جهت دقیق نقطهٔ دسترسی از گوشی قابل استخراج نیست و فقط فاصله تخمینی و فرکانس نمایش داده می‌شود.</string>
+    <style name="Theme.Shenasa" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorSecondary">@color/accent2</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/bg</item>
+    </style>
+</resources>
